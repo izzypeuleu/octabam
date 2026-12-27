@@ -1,0 +1,62 @@
+{
+  "firmware": "1.40C",
+  "moduleVersion": "0.2.1-experimental",
+  "hardware": true,
+  "model": "MKII",
+  "capturedOn": "2026-12-25",
+  "capturedBy": "repeat98",
+  "imageSha256": "c6dfab81b9f9c662bcd4b41a7a15e210438959c4e90a18fef933fc4fa677a561",
+  "baseIdentity": "ca3f8750938cd84366b9660813a93b2aff2698496cde370eb40688c7d71f286d",
+  "packageSha256": "414757198d109d29197a2cdbcdbaece31290466e4841cb6fa5cd524eaa6a53e7",
+  "sourceRevision": "0654cf71720bcf71b4cbea1f78a1043d8093d185",
+  "setup": "The owner's Octatrack MKII, OS 1.40C, RAM-booted on development twin ca3f8750 of Modwerk base 0.8.11 (imageSha256 is that twin's MAIN image; baseIdentity is the identity the unit reported; nothing flashed). The release package named here ran alone as an unsaved trial. Track 2 of pattern D01, transport stopped, the panel driven over USB: Midiverb I/II on FX2: the chooser with LEVEL turned to Midiverb before YES, the page with FX2, then PROG, BANK and MIX turned. Each picture is the unit's own LCD, read over USB by the session's png step: 128x64 at integer scale 2 (256x128), two grey levels in an 8-bit greyscale PNG, not edited. Hardware captures, not emulator ones.",
+  "palette": {
+    "on": [
+      24,
+      24,
+      24
+    ],
+    "off": [
+      255,
+      255,
+      255
+    ]
+  },
+  "images": [
+    {
+      "path": "midiverb-chooser.png",
+      "sha256": "8e23670ce9dcc1de395e2dbbdd97cd11ace45390238582f8bf9130dfe8dd757c",
+      "scale": 2,
+      "page": "FX2 SETUP (effect chooser)",
+      "state": "Track 2 on FX2 SETUP: FUNC+FX2 opened the chooser, LEVEL moved the cursor down to MIDIVRB I/II (DELAY is the track's current effect)."
+    },
+    {
+      "path": "midiverb-page.png",
+      "sha256": "f178732285c8a10a3eb0890de5c1c3b207956c54688cf9d7f34c6f246c98c344",
+      "scale": 2,
+      "page": "FX2",
+      "state": "Track 2 with Midiverb I/II on FX2 after YES and FX2: PROG, LEVL, BANK and MIX at the defaults."
+    },
+    {
+      "path": "midiverb-prog.png",
+      "sha256": "22561516cdf5855386ccde44e319f0c374ec769a502e29f68c5b7210252f80b1",
+      "scale": 2,
+      "page": "FX2",
+      "state": "Knob A turned to the third program: the message box reads 3 .2S MEDIUM BRIGHT, its number on the original, then its name."
+    },
+    {
+      "path": "midiverb-bank.png",
+      "sha256": "3142ebb9683e33b1ca891418ec0ba204bbb544eaf3045afb05d6919374068410",
+      "scale": 2,
+      "page": "FX2",
+      "state": "Knob D turned to MV2: the message box names the bank, MIDIVERB II."
+    },
+    {
+      "path": "midiverb-mix.png",
+      "sha256": "c5e9bfffd6e185332226f6c4bc656a58ea60caa1eb2b64b2f42cd1113f4b2a8a",
+      "scale": 2,
+      "page": "FX2",
+      "state": "MIX (knob F) turned up to 80 of 127."
+    }
+  ]
+}
